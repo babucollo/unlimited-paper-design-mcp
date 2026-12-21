@@ -2,7 +2,8 @@
 $ErrorActionPreference = 'SilentlyContinue'
 
 $port = 29980
-$bridge = Join-Path $env:USERPROFILE 'paper-mcp-bridge.mjs'
+$bridge = Join-Path $PSScriptRoot 'paper-mcp-bridge.mjs'
+if (-not (Test-Path $bridge)) { $bridge = Join-Path $env:USERPROFILE 'paper-mcp-bridge.mjs' }
 $node = (Get-Command node -ErrorAction SilentlyContinue).Source
 if (-not $node) { $node = 'C:\Program Files\nodejs\node.exe' }
 $logDir = Join-Path $env:USERPROFILE '.paper-mcp'

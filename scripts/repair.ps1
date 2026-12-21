@@ -17,7 +17,7 @@ New-Item -ItemType Directory -Path $bin -Force | Out-Null
 foreach ($name in @('paper-mcp-bridge.mjs', 'paper-mcp-bridge-supervise.ps1')) {
   $src = Join-Path $bin $name
   $dst = Join-Path $homeDir $name
-  if ((Test-Path $src) -and -not (Test-Path $dst)) {
+  if (Test-Path $src) {
     Copy-Item $src $dst -Force
   }
 }

@@ -4,7 +4,7 @@
 
 **Remote-HTTP MCP for Paper design, served locally.** Give your AI agent an editable design canvas without keeping Paper Desktop open.
 
-![Verified write test](./assets/screenshot.svg)
+![Cover](./assets/cover.svg)
 
 </div>
 
@@ -22,26 +22,25 @@ Design agents need a canvas they can actually edit, not just describe. Paper Des
 
 This is **not** Paper's hosted MCP. It runs on your own machine. You sign in to Paper once yourself.
 
+## Requirements
+
+- Windows (the supervisor, repair and startup integration are Windows-only today)
+- Node.js 20+
+- A Paper account (free tier works)
+- Paper's CLI login, once: `paper-remote-mcp login`
+
 ## Quickstart
 
-### Windows (PowerShell)
-
 ```powershell
-git clone https://github.com/WHOELSE150/unlimited-paper-design-mcp.git
+git clone https://github.com/babucollo/unlimited-paper-design-mcp.git
 cd unlimited-paper-design-mcp
-powershell -ExecutionPolicy Bypass -File scripts/install.ps1
+paper-remote-mcp login
+powershell -ExecutionPolicy Bypass -File scripts/install.ps1 -SkipLogin
 ```
 
-### macOS / Linux
+`paper-remote-mcp login` opens a normal browser window once. After that, the bridge runs headless.
 
-```bash
-git clone https://github.com/WHOELSE150/unlimited-paper-design-mcp.git
-cd unlimited-paper-design-mcp
-chmod +x scripts/install.sh
-./scripts/install.sh
-```
-
-Then sign in to Paper when the headless browser opens. Verify:
+Then verify:
 
 ```bash
 opencode mcp list
@@ -53,18 +52,20 @@ Expected: `✓ unlimited-paper-design`.
 
 - [Install and first run](./docs/install.md)
 - [Agent setup](./docs/agent-setup.md)
+- [Best use cases](./docs/use-cases.md)
 - [Troubleshooting](./docs/troubleshooting.md)
 - [Security](./docs/security.md)
 
 ## Limitations
 
+- Windows only for the automation scripts. The MCP itself is plain HTTP.
 - Local only: port `29980` binds to `127.0.0.1`, not the public internet.
 - Paper login is per machine; the repo ships no session.
-- Uses Paper's web app through `paper-remote-mcp`; a Paper redesign may require an update.
+- Uses Paper's web app through `paper-remote-mcp`; a Paper update may require changes.
 
 ## Credits
 
-Built on [paper-remote-mcp](https://github.com/) and [Paper](https://paper.design). Not affiliated with Paper.
+Built on [paper-remote-mcp](https://github.com/vcashwin/paper-remote-mcp) and [Paper](https://paper.design). Not affiliated with Paper.
 
 ## License
 

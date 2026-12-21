@@ -24,4 +24,12 @@ Run repair. It restores scripts from `~/.paper-mcp/bin`. If that folder is gone,
 
 ## Browser opens but no tools
 
-Sign in to Paper in the headless browser. The bridge waits for a valid session before publishing tools.
+Sign in first with `paper-remote-mcp login` (headed browser), then restart repair. The headless bridge reuses that session and cannot show a login page itself.
+
+## Bridge restart-loops
+
+Check `bridge.err.log` for `startup failed`. If it mentions sign-in or auth, run `paper-remote-mcp login` and restart repair.
+
+## Logon error dialog after uninstall
+
+The startup shortcut outlived the install. Delete `%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\PaperMCPBridge.vbs`.
