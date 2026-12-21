@@ -1,0 +1,20 @@
+# Secrets and local state
+.env
+.env.*
+*.pem
+*.key
+tokens/
+*.log
+.paper-mcp/
+downloads/
+service.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Plan scratch
+.superpowers/
