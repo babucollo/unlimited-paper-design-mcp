@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { execSync } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
 
 const HOME = os.homedir();
@@ -36,7 +37,15 @@ process.stderr.write = (chunk, _enc, cb) => {
   return true;
 };
 
-const MCP_DIR = process.env.PAPER_REMOTE_MCP_PATH || path.join(HOME, 'AppData/Roaming/npm/node_modules/paper-remote-mcp');
+function resolveMcpDir() {
+  if (process.env.PAPER_REMOTE_MCP_PATH) return process.env.PAPER_REMOTE_MCP_PATH;
+  try {
+    const root = execSync('npm root -g', { encoding: 'utf8' }).trim();
+    if (root) return path.join(root, 'paper-remote-mcp');
+  } catch {}
+  return path.join(HOME, 'AppData/Roaming/npm/node_modules/paper-remote-mcp');
+}
+const MCP_DIR = resolveMcpDir();
 const BASE = pathToFileURL(MCP_DIR).href.replace(/\/$/, '');
 const SDK = BASE + '/node_modules/@modelcontextprotocol/sdk/dist/esm';
 
@@ -84,6 +93,9 @@ async function startHost() {
   } catch (err) {
     startupError = err instanceof Error ? err.message : String(err);
     log('startup failed:', err instanceof Error ? err.stack : err);
+    if (/sign|auth|login|token/i.test(startupError)) {
+      log('HINT: sign in once with: paper-remote-mcp login');
+    }
     markReady();
     setTimeout(() => process.exit(1), 250);
   }

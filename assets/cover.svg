@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#F6F3EC"/>
+  <g font-family="Inter Tight, Segoe UI, Arial, sans-serif">
+    <rect x="84" y="84" width="26" height="26" rx="7" fill="#E8612C"/>
+    <text x="124" y="103" font-size="15" font-weight="600" fill="#15181A" letter-spacing="-0.15">unlimited-paper-design-mcp</text>
+    <text x="1356" y="102" font-size="12" fill="#7A8285" text-anchor="end" letter-spacing="1.9">OPENCODE · MCP</text>
+
+    <text x="84" y="330" font-size="96" font-weight="800" fill="#15181A" letter-spacing="-4.3">Design in Paper.</text>
+    <text x="84" y="424" font-size="96" font-weight="800" fill="#15181A" letter-spacing="-4.3">No window open.</text>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#3C4347">
+      <text x="84" y="476">A remote-HTTP MCP for Paper, served locally on your machine.</text>
+      <text x="84" y="506">Your agent writes real design layers while Paper Desktop stays closed.</text>
+    </g>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#15181A">
+      <rect x="84" y="556" width="132" height="40" rx="20" fill="#FFFFFF" stroke="#D9D4C8"/>
+      <text x="150" y="581" text-anchor="middle">49 Paper tools</text>
+      <rect x="228" y="556" width="160" height="40" rx="20" fill="#FFFFFF" stroke="#D9D4C8"/>
+      <text x="308" y="581" text-anchor="middle">No Paper Desktop</text>
+      <rect x="400" y="556" width="170" height="40" rx="20" fill="#FFFFFF" stroke="#D9D4C8"/>
+      <text x="485" y="581" text-anchor="middle">One-command repair</text>
+      <rect x="582" y="556" width="140" height="40" rx="20" fill="#FFFFFF" stroke="#D9D4C8"/>
+      <text x="652" y="581" text-anchor="middle">OpenCode ready</text>
+    </g>
+
+    <rect x="84" y="648" width="860" height="188" rx="16" fill="#15181A"/>
+    <circle cx="116" cy="680" r="5" fill="#E8612C"/>
+    <circle cx="134" cy="680" r="5" fill="#7A8285"/>
+    <circle cx="152" cy="680" r="5" fill="#3C4347"/>
+    <g font-family="Consolas, Courier New, monospace" font-size="15">
+      <text x="116" y="722" fill="#F6F3EC"><tspan fill="#E8612C">$ </tspan>powershell -File scripts/install.ps1</text>
+      <text x="116" y="750" fill="#7A8285">installing bridge · writing OpenCode config · starting supervisor</text>
+      <text x="116" y="778" fill="#F6F3EC"><tspan fill="#E8612C">$ </tspan>opencode mcp list</text>
+      <text x="116" y="806" fill="#8A9A7B">✓ unlimited-paper-design   connected</text>
+    </g>
+
+    <line x1="84" y1="846" x2="1356" y2="846" stroke="#E7E3DA"/>
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#7A8285">
+      <text x="84" y="876">github.com/babucollo/unlimited-paper-design-mcp</text>
+      <text x="1356" y="876" text-anchor="end">MIT · 2026</text>
+    </g>
+
+    <g>
+      <rect x="1096" y="240" width="260" height="196" rx="14" fill="#FFFFFF" stroke="#D9D4C8"/>
+      <rect x="1114" y="258" width="64" height="8" rx="4" fill="#15181A"/>
+      <circle cx="1338" cy="262" r="5" fill="#E8612C"/>
+      <rect x="1114" y="282" width="224" height="70" rx="8" fill="#F6F3EC" stroke="#EFEAE0"/>
+      <rect x="1114" y="366" width="150" height="7" rx="3.5" fill="#D9D4C8"/>
+      <rect x="1114" y="382" width="110" height="7" rx="3.5" fill="#D9D4C8"/>
+      <rect x="1114" y="400" width="92" height="26" rx="13" fill="#E8612C"/>
+    </g>
+  </g>
+</svg>
