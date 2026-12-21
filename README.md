@@ -48,6 +48,10 @@ opencode mcp list
 
 Expected: `✓ unlimited-paper-design`.
 
+## Install with your agent
+
+Do not want to run commands yourself? Copy the prompt from [PROMPT.md](./PROMPT.md) into your AI agent. It carries the full install guide, checks, repair steps, and safety rules.
+
 ## Docs
 
 - [Install and first run](./docs/install.md)
